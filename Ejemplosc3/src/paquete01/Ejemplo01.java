@@ -37,4 +37,4 @@ public class Ejemplo01 {
         int[][] arreglo4 = {{10, 20}, {100, 200, 300}};
     }
     
-}
+} //Un arreglo .length muestra el numero de filas ->
