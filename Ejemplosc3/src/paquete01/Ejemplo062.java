@@ -31,6 +31,11 @@ public class Ejemplo062 {
                 valor = arreglo1[fila][col];
                 sumaIndices = fila +col;
                 if (sumaIndices%2 == 0 && sumaIndices>0){
+                    /*
+                    Estoy creando una nueva variable que suma fila + col, para 
+                    despues hacer que el if evalue esta variable para ver
+                    si es que son pares y mayores a 0
+                    */
                     suma = suma + valor;
                 }
                 
